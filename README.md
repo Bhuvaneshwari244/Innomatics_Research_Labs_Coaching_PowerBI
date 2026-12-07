@@ -1,192 +1,197 @@
-# 📊 Power BI | Innomatics Research Labs Coaching
+# Innomatics Research Labs – Coaching Power BI
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Business%20Intelligence-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811?logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Power%20Query-Data%20Transformation-5A9BD5" />
+  <img src="https://img.shields.io/badge/DAX-Data%20Analysis%20Expressions-4472C4" />
+  <img src="https://img.shields.io/badge/M%20Language-Power%20Query-008CBA" />
+  <img src="https://img.shields.io/badge/Data%20Modeling-Star%20Schema-6A5ACD" />
+  <img src="https://img.shields.io/badge/Business%20Intelligence-Analytics-orange" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Cleaning-Transformation-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data%20Modeling-Relationships-green?style=flat-square" />
-  <img src="https://img.shields.io/badge/DAX-Measures-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/KPI%20Development-Analytics-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Interactive%20Dashboards-Visualization-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/Report%20Design-Data%20Storytelling-informational?style=flat-square" />
+  <strong>Domain:</strong> Business Intelligence and Data Visualization
+  <br/>
+  <strong>Primary Tool:</strong> Microsoft Power BI Desktop
+  <br/>
+  <strong>Data Preparation:</strong> Power Query
+  <br/>
+  <strong>Query Language:</strong> M Language
+  <br/>
+  <strong>Calculation Language:</strong> DAX (Data Analysis Expressions)
+  <br/>
+  <strong>Data Modeling:</strong> Relationships, Cardinality, Star Schema
+  <br/>
+  <strong>Analytical Techniques:</strong> Aggregation, Filtering, KPI Development, Time Intelligence
+  <br/>
+  <strong>Visualization:</strong> Charts, Tables, Cards, Interactive Dashboards
+  <br/>
+  <strong>Interactivity:</strong> Filters, Slicers, Drill-Down, Drill-Through, Bookmarks
+  <br/>
+  <strong>Reporting:</strong> Power BI Reports and Power BI Service
+  <br/>
+  <strong>Learning Focus:</strong> Practical Exercises and Examination Preparation
 </p>
-
-**Key Skills:** Microsoft Power BI | Power Query | DAX | Data Import | Data Cleaning | Data Transformation | Data Modeling | Table Relationships | Calculated Columns | Measures | KPI Development | Data Visualization | Interactive Dashboards | Business Intelligence | Analytical Thinking
 
 ---
 
-## 📌 1. About This Repository
+## 1. Project Overview
 
-This repository contains my Power BI learning materials, practical exercises, and examination preparation work completed as part of the **Innomatics Research Labs Coaching Program**.
+Welcome to my **Innomatics Research Labs – Coaching Power BI Repository**!
 
-The purpose of this repository is to develop practical Business Intelligence skills by learning how to transform raw data into meaningful information through data preparation, modeling, calculations, visualization, and reporting.
+This repository contains my Power BI learning materials, practical exercises, business intelligence concepts, and examination preparation resources completed as part of the Innomatics Research Labs Coaching Program.
 
-Power BI helps convert data from different sources into interactive reports and dashboards that support business analysis and data-driven decision-making.
+The main objective is to develop practical Business Intelligence skills by learning how to import, clean, transform, model, analyze, and visualize data using Microsoft Power BI.
 
-### 🎯 Learning Objectives
+The repository focuses on understanding the complete Power BI workflow, from raw data ingestion to interactive dashboards and business reporting.
 
-- Understand Business Intelligence and Power BI fundamentals.
+## 2. Project Objectives
+
+- Understand Business Intelligence fundamentals.
+- Learn the Power BI interface and components.
 - Import data from different sources.
-- Clean and transform data using Power Query.
-- Understand data types and data quality.
-- Combine datasets using Merge and Append operations.
+- Clean and transform datasets using Power Query.
+- Understand M Language.
 - Build data models and establish table relationships.
+- Understand fact tables and dimension tables.
+- Practice Star Schema modeling.
 - Create calculated columns and DAX measures.
 - Develop business KPIs.
-- Design interactive reports and dashboards.
-- Use filters, slicers, drill-down, and drill-through.
+- Design meaningful data visualizations.
+- Build interactive reports and dashboards.
+- Use slicers, filters, bookmarks, and drill-through.
 - Prepare for Power BI assessments and examinations.
 
----
+## 3. Individual Learning Projects and Modules
 
-## 🧠 2. What is Business Intelligence?
+### Project 1: Power BI Fundamentals and Business Intelligence
 
-Business Intelligence (BI) is the process of collecting, transforming, analyzing, and presenting business data to help organizations make informed decisions.
+**Objective**
 
-BI tools help businesses understand performance, identify trends, monitor KPIs, and discover opportunities for improvement.
+To understand the fundamentals of Business Intelligence and learn how Microsoft Power BI supports data analysis and business decision-making.
 
-### Examples of Business Intelligence
+**Problem Statement**
 
-| Business Area | Example Analysis |
-|---|---|
-| Sales | Total revenue and monthly sales trends |
-| Finance | Profit, expenses, and financial performance |
-| Human Resources | Employee count and attrition |
-| Marketing | Campaign performance and customer engagement |
-| Operations | Production and operational efficiency |
-| Customer Analytics | Customer segmentation and retention |
+Organizations generate data from multiple sources, but raw data alone does not provide meaningful business insights.
 
-### What is Microsoft Power BI?
+Business Intelligence tools help transform data into useful information through analysis, visualization, and reporting.
 
-Microsoft Power BI is a Business Intelligence and data visualization platform used to connect to data sources, transform data, build data models, create reports, and share insights.
+**Technology Used**
 
-### Power BI Components
+- Microsoft Power BI Desktop
+- Power BI Service
+- Power BI Mobile
 
-| Component | Purpose |
-|---|---|
-| Power BI Desktop | Create data models, reports, and visualizations |
-| Power BI Service | Publish, share, and manage reports online |
-| Power BI Mobile | View reports on mobile devices |
-| Power Query | Clean and transform data |
-| Power Pivot | Work with data models and relationships |
-| DAX | Create calculations and analytical measures |
+**Concepts Covered**
 
----
+- Business Intelligence fundamentals.
+- Power BI architecture.
+- Power BI Desktop.
+- Power BI Service.
+- Power BI Mobile.
+- Power Query.
+- Power Pivot.
+- DAX.
 
-## 🔄 3. Power BI Workflow
+**Implementation Workflow**
 
-A typical Power BI development process follows these stages:
+1. Understand the purpose of Business Intelligence.
+2. Explore Power BI components.
+3. Understand the Power BI interface.
+4. Learn how data connects to Power BI.
+5. Explore the report, data, and model views.
+6. Understand how reports and dashboards support decision-making.
 
-```text
-Data Sources
-     |
-     v
-Data Import
-     |
-     v
-Power Query
-     |
-     v
-Data Cleaning & Transformation
-     |
-     v
-Data Modeling
-     |
-     v
-DAX Calculations
-     |
-     v
-Data Visualization
-     |
-     v
-Interactive Reports & Dashboards
-     |
-     v
-Publish & Share
-```
+**Outcome**
 
-### Explanation of Each Stage
-
-1. **Data Sources:** Connect to Excel, CSV, databases, web sources, and other supported sources.
-2. **Data Import:** Load or connect to the required datasets.
-3. **Power Query:** Clean and transform raw data.
-4. **Data Modeling:** Establish relationships between tables.
-5. **DAX Calculations:** Create measures and calculated columns.
-6. **Visualization:** Present data through charts, tables, cards, and other visuals.
-7. **Publishing:** Publish reports to Power BI Service for sharing and collaboration.
+Developed a foundation in Business Intelligence and understood the role of Power BI in converting data into meaningful business insights.
 
 ---
 
-## 📥 4. Data Import in Power BI
+### Project 2: Data Import and Connectivity
 
-Data import is the process of connecting Power BI to different data sources.
+**Objective**
 
-### Common Data Sources
+To learn how to connect Power BI to different data sources and import data for analysis.
 
-- Microsoft Excel
-- CSV files
-- SQL Server
-- MySQL
-- Web
-- Text files
-- SharePoint
-- Folder-based datasets
+**Problem Statement**
 
-### Importing Data
+Business data is stored in different formats and platforms. Before analysis, the required information must be connected to and loaded into Power BI.
 
-1. Open Power BI Desktop.
-2. Select **Home → Get Data**.
-3. Choose the required data source.
-4. Select the file or provide connection details.
-5. Preview the data.
-6. Select **Load** or **Transform Data**.
+**Data Sources Covered**
 
-### Import Mode vs DirectQuery
+- Microsoft Excel.
+- CSV files.
+- SQL Server.
+- MySQL.
+- Web sources.
+- Text files.
+- SharePoint.
+- Folder-based datasets.
+
+**Techniques and Methods**
+
+- Data connection.
+- Data import.
+- Data preview.
+- Import Mode.
+- DirectQuery.
+- Data refresh.
+
+**Import Mode vs DirectQuery**
 
 | Feature | Import Mode | DirectQuery |
 |---|---|---|
 | Data Storage | Data is loaded into the Power BI model | Data remains in the source |
 | Performance | Often faster for report interactions | Depends on the source and queries |
-| Data Refresh | Requires refresh to retrieve updates | Queries the source during interactions |
-| Use Case | Analytical reporting and smaller models | Scenarios requiring source-level querying |
+| Refresh | Requires refresh to retrieve updates | Queries the source during interactions |
+| Usage | Analytical reporting | Source-level querying scenarios |
+
+**Implementation Workflow**
+
+1. Open Power BI Desktop.
+2. Select Get Data.
+3. Choose the required data source.
+4. Select the dataset or enter connection details.
+5. Preview the data.
+6. Choose Load or Transform Data.
+7. Verify the imported tables.
+
+**Outcome**
+
+Learned how to connect Power BI to different data sources and prepare datasets for further transformation and analysis.
 
 ---
 
-## 🧹 5. Power Query – Data Cleaning and Transformation
+### Project 3: Power Query – Data Cleaning and Transformation
 
-Power Query is the data preparation and transformation engine available in Power BI.
+<badge color="success">Core Data Preparation Module</badge>
 
-It helps convert raw data into a structured format before loading it into the data model.
+**Objective**
 
-### Why is Power Query Important?
+To learn how to clean, transform, and structure raw datasets using Power Query before loading them into the Power BI data model.
 
-Real-world datasets may contain:
+**Problem Statement**
 
-- Missing values
-- Duplicate records
-- Incorrect data types
-- Unnecessary columns
-- Inconsistent text values
-- Incorrect date formats
-- Extra spaces
-- Unwanted rows
+Raw datasets may contain missing values, duplicate records, inconsistent text, incorrect data types, unwanted columns, and formatting issues.
 
-Power Query provides tools to handle these issues without manually modifying the original source files.
+Power Query provides tools to prepare datasets without manually changing the original source files.
 
-### Common Power Query Operations
+**Technologies Used**
+
+- Power BI Desktop.
+- Power Query Editor.
+- M Language.
+
+**Techniques and Methods**
 
 | Operation | Purpose |
 |---|---|
 | Remove Columns | Remove unnecessary fields |
 | Remove Rows | Delete unwanted records |
-| Remove Duplicates | Identify and remove repeated records |
-| Replace Values | Replace specific values |
-| Change Data Type | Assign correct column data types |
+| Remove Duplicates | Remove repeated records |
+| Replace Values | Replace specified values |
+| Change Data Type | Assign correct column types |
 | Split Column | Divide a column into multiple columns |
 | Merge Columns | Combine multiple columns |
 | Trim | Remove leading and trailing spaces |
@@ -196,7 +201,11 @@ Power Query provides tools to handle these issues without manually modifying the
 | Unpivot Columns | Convert columns into attribute-value rows |
 | Fill Down | Fill missing values using the previous value |
 
-### Power Query Example
+**M Language**
+
+M is the formula language used by Power Query to define data extraction and transformation operations.
+
+Example:
 
 ```powerquery
 = Table.TransformColumnTypes(
@@ -208,249 +217,216 @@ Power Query provides tools to handle these issues without manually modifying the
 )
 ```
 
-This example changes the data types of the `OrderDate` and `Sales` columns.
+**Implementation Workflow**
 
-### What is M Language?
+1. Connect Power BI to a dataset.
+2. Select Transform Data.
+3. Open Power Query Editor.
+4. Inspect column names and data types.
+5. Remove unnecessary rows and columns.
+6. Handle duplicate records.
+7. Replace or handle missing values where appropriate.
+8. Correct data types.
+9. Apply required transformations.
+10. Close and apply the changes.
 
-M is the language used by Power Query to define data extraction and transformation steps.
+**Outcome**
 
-Example:
-
-```powerquery
-let
-    Source = Excel.Workbook(
-        File.Contents("Sales.xlsx"),
-        null,
-        true
-    ),
-    SalesData = Source{[Item="Sheet1",Kind="Sheet"]}[Data]
-in
-    SalesData
-```
-
-Power Query generates M code as transformation steps are applied through its interface.
+Developed practical knowledge of data cleaning, transformation, and M Language fundamentals using Power Query.
 
 ---
 
-## 🔗 6. Data Modeling
+### Project 4: Data Modeling and Relationships
 
-Data modeling is the process of organizing tables and defining relationships between them.
+**Objective**
 
-A good data model helps improve report accuracy, calculation logic, and performance.
+To understand how multiple tables can be organized and connected to create an effective analytical data model.
 
-### Types of Relationships
+**Problem Statement**
+
+Business datasets often contain multiple related tables. Without appropriate relationships, combining and analyzing information across tables can become difficult.
+
+Data modeling establishes connections between tables and supports accurate calculations and reporting.
+
+**Technologies Used**
+
+- Power BI Desktop.
+- Model View.
+- DAX.
+
+**Concepts and Techniques**
+
+**1. Types of Relationships**
 
 | Relationship | Explanation |
 |---|---|
-| One-to-One (1:1) | One record in each table matches one record in the other table |
-| One-to-Many (1:*) | One record in the first table can match multiple records in the second |
-| Many-to-One (*:1) | Multiple records in the first table relate to one record in the second |
-| Many-to-Many (*:*) | Multiple records in both tables can relate to each other |
+| One-to-One (1:1) | One record matches one record in another table |
+| One-to-Many (1:*) | One record relates to multiple records |
+| Many-to-One (*:1) | Multiple records relate to one record |
+| Many-to-Many (*:*) | Multiple records in both tables can be related |
 
-### Primary Key
+**2. Primary Key**
 
-A Primary Key uniquely identifies each record in a table.
+A column that uniquely identifies each record in a table.
 
 Example: `CustomerID`
 
-### Foreign Key
+**3. Foreign Key**
 
-A Foreign Key connects a record to a related record in another table.
+A column that references a related record in another table.
 
-Example: `CustomerID` in a Sales table referencing the Customer table.
+Example: `CustomerID` in an Orders table.
 
-### Star Schema
+**4. Star Schema**
 
-A Star Schema is a common data modeling design consisting of:
+A data modeling structure containing:
 
-- Fact Table: Stores measurable business transactions.
-- Dimension Tables: Store descriptive information used for filtering and grouping.
+- Fact Tables: Store measurable business transactions.
+- Dimension Tables: Store descriptive attributes.
 
 Example:
 
 ```text
-              Customer
-                  |
-                  |
-Product ---- Sales Fact ---- Date
-                  |
-                  |
-               Region
+                 Customer
+                    |
+                    |
+Product ------ Sales Fact ------ Date
+                    |
+                    |
+                  Region
 ```
 
-### Fact Table
+**Implementation Workflow**
 
-Contains measurable business data such as:
+1. Load the required tables.
+2. Open Model View.
+3. Identify common columns.
+4. Establish table relationships.
+5. Configure relationship cardinality.
+6. Understand filter direction.
+7. Identify fact and dimension tables.
+8. Organize the model using a suitable schema.
 
-- Sales Amount
-- Quantity
-- Profit
-- Order Count
+**Outcome**
 
-### Dimension Table
-
-Contains descriptive attributes such as:
-
-- Customer Name
-- Product Category
-- Region
-- Date
-- Department
+Learned how relationships, keys, cardinality, and Star Schema help organize data for effective reporting.
 
 ---
 
-## 🧮 7. DAX – Data Analysis Expressions
+### Project 5: DAX – Data Analysis Expressions
 
-DAX stands for **Data Analysis Expressions**.
+<badge color="success">Core Analytical Calculation Module</badge>
 
-It is a formula language used in Power BI to create calculations, measures, calculated columns, and calculated tables.
+**Objective**
 
-DAX helps analyze data dynamically based on report filters and user selections.
+To learn DAX and create calculations that support business analysis and dynamic reporting.
 
-### 7.1 Calculated Columns
+**Problem Statement**
 
-A calculated column creates a new column in a table by evaluating a DAX expression for each row.
+Business reports require calculations such as total sales, average revenue, customer count, profit, and growth.
+
+DAX enables users to create calculated columns, measures, and calculated tables in Power BI.
+
+**Technology Used**
+
+- DAX.
+- Power BI Desktop.
+- Data Model.
+
+**A. Calculated Columns**
+
+Calculated columns create new values by evaluating a formula for each row.
 
 Example:
 
 ```dax
-Total Amount = Sales[Quantity] * Sales[Unit Price]
+Total Amount =
+Sales[Quantity] * Sales[Unit Price]
 ```
 
-**Uses:**
+**Uses**
+
 - Row-level calculations.
 - Creating categories.
-- Deriving new attributes from existing columns.
+- Deriving new attributes.
 
-### 7.2 Measures
+**B. Measures**
 
-A measure is a dynamic calculation evaluated according to the current filter context.
+Measures calculate results dynamically according to the current filter context.
 
 Example:
 
 ```dax
-Total Sales = SUM(Sales[SalesAmount])
+Total Sales =
+SUM(Sales[SalesAmount])
 ```
 
-**Uses:**
+**Uses**
+
 - KPI cards.
 - Revenue calculations.
 - Profit analysis.
 - Dynamic reporting.
 
-### Calculated Columns vs Measures
+**Calculated Columns vs Measures**
 
 | Feature | Calculated Column | Measure |
 |---|---|---|
 | Calculation | Row by row | Evaluated when queried |
-| Storage | Stored in the data model | Result calculated dynamically |
-| Filter Context | Does not automatically change with report filters after calculation | Responds to filter context |
-| Common Use | Creating categories and row-level values | KPIs and aggregations |
+| Storage | Stored in the model | Result calculated dynamically |
+| Filter Context | Values are calculated during model processing | Responds to filter context |
+| Common Use | Categories and row-level values | KPIs and aggregations |
+
+**Important DAX Functions**
+
+| Category | Functions |
+|---|---|
+| Aggregation | `SUM()`, `AVERAGE()`, `MIN()`, `MAX()` |
+| Counting | `COUNT()`, `COUNTA()`, `DISTINCTCOUNT()` |
+| Logical | `IF()`, `AND()`, `OR()`, `SWITCH()`, `NOT()` |
+| Filtering | `CALCULATE()`, `FILTER()`, `ALL()`, `ALLEXCEPT()` |
+| Context | `VALUES()`, `REMOVEFILTERS()` |
+| Time Intelligence | `TOTALYTD()`, `TOTALQTD()`, `TOTALMTD()`, `DATEADD()` |
+| Text | `LEFT()`, `RIGHT()`, `MID()`, `LEN()`, `UPPER()`, `LOWER()` |
+
+**Implementation Workflow**
+
+1. Understand the business calculation.
+2. Identify the relevant table and columns.
+3. Decide whether a calculated column or measure is required.
+4. Write the DAX expression.
+5. Validate the result.
+6. Use the calculation in report visuals.
+7. Test how the calculation responds to filters.
+
+**Outcome**
+
+Developed an understanding of DAX syntax, measures, calculated columns, aggregation functions, logical functions, and filter context.
 
 ---
 
-## 📚 8. Important DAX Functions
+### Project 6: KPI Development and Business Analysis
 
-DAX provides functions for aggregation, logical operations, filtering, date calculations, and text manipulation.
+**Objective**
 
-### 8.1 Aggregation Functions
+To learn how to calculate and display Key Performance Indicators that help evaluate business performance.
 
-| Function | Purpose | Example |
-|---|---|---|
-| `SUM()` | Adds values | `SUM(Sales[Amount])` |
-| `AVERAGE()` | Calculates average | `AVERAGE(Sales[Amount])` |
-| `MIN()` | Returns minimum | `MIN(Sales[Amount])` |
-| `MAX()` | Returns maximum | `MAX(Sales[Amount])` |
-| `COUNT()` | Counts numeric values | `COUNT(Sales[OrderID])` |
-| `COUNTA()` | Counts non-blank values | `COUNTA(Sales[Customer])` |
-| `DISTINCTCOUNT()` | Counts unique values | `DISTINCTCOUNT(Sales[CustomerID])` |
+**Problem Statement**
 
-### 8.2 Logical Functions
+Business users need summarized performance indicators rather than reviewing every individual transaction.
 
-| Function | Purpose |
-|---|---|
-| `IF()` | Checks a condition |
-| `AND()` | Checks whether multiple conditions are true |
-| `OR()` | Checks whether at least one condition is true |
-| `SWITCH()` | Evaluates multiple conditions |
-| `NOT()` | Reverses a logical result |
+KPIs help monitor important business metrics and support decision-making.
 
-Example:
+**Concepts and Techniques**
 
-```dax
-Sales Category =
-IF(
-    Sales[SalesAmount] >= 1000,
-    "High Sales",
-    "Low Sales"
-)
-```
+- KPI development.
+- Aggregation.
+- Distinct counting.
+- Percentage calculations.
+- Business metric analysis.
+- DAX measures.
 
-### 8.3 Filter Functions
-
-| Function | Purpose |
-|---|---|
-| `CALCULATE()` | Evaluates an expression under modified filter context |
-| `FILTER()` | Returns rows satisfying a condition |
-| `ALL()` | Removes filters from a table or column |
-| `ALLEXCEPT()` | Removes filters except specified columns |
-| `REMOVEFILTERS()` | Clears filters from specified tables or columns |
-| `VALUES()` | Returns distinct values in the current context |
-
-Example:
-
-```dax
-High Value Sales =
-CALCULATE(
-    SUM(Sales[SalesAmount]),
-    Sales[SalesAmount] > 1000
-)
-```
-
-### 8.4 Time Intelligence Functions
-
-| Function | Purpose |
-|---|---|
-| `TOTALYTD()` | Calculates year-to-date values |
-| `TOTALQTD()` | Calculates quarter-to-date values |
-| `TOTALMTD()` | Calculates month-to-date values |
-| `SAMEPERIODLASTYEAR()` | Returns the corresponding period in the previous year |
-| `DATEADD()` | Shifts dates by a specified interval |
-| `DATESYTD()` | Returns dates from the beginning of the year to the current context |
-
-Example:
-
-```dax
-YTD Sales =
-TOTALYTD(
-    [Total Sales],
-    'Date'[Date]
-)
-```
-
-Time intelligence calculations generally require a properly configured date table.
-
-### 8.5 Text Functions
-
-| Function | Purpose |
-|---|---|
-| `LEFT()` | Extracts characters from the beginning |
-| `RIGHT()` | Extracts characters from the end |
-| `MID()` | Extracts characters from a specified position |
-| `LEN()` | Returns text length |
-| `CONCATENATE()` | Combines text values |
-| `UPPER()` | Converts text to uppercase |
-| `LOWER()` | Converts text to lowercase |
-
----
-
-## 📊 9. KPI Development
-
-KPI stands for **Key Performance Indicator**.
-
-A KPI is a measurable value used to evaluate how effectively a business is achieving a particular objective.
-
-### Common Business KPIs
+**Common Business KPIs**
 
 | KPI | Description |
 |---|---|
@@ -462,7 +438,7 @@ A KPI is a measurable value used to evaluate how effectively a business is achie
 | Profit Margin | Profit as a percentage of revenue |
 | Growth Rate | Percentage change over a period |
 
-### Example DAX Measures
+**Example DAX Measures**
 
 ```dax
 Total Sales =
@@ -497,17 +473,40 @@ DIVIDE(
 )
 ```
 
-KPIs help users quickly understand business performance without examining every individual transaction.
+**Implementation Workflow**
+
+1. Identify important business metrics.
+2. Select the relevant data columns.
+3. Create DAX measures.
+4. Validate the calculations.
+5. Display KPIs using Card visuals.
+6. Analyze the results under different filter selections.
+
+**Outcome**
+
+Learned how to create business KPIs and summarize business performance using DAX.
 
 ---
 
-## 📈 10. Data Visualization in Power BI
+### Project 7: Data Visualization and Dashboard Development
 
-Data visualization represents information using charts, graphs, tables, and other visual elements.
+**Objective**
 
-Power BI offers a variety of visuals to communicate business information effectively.
+To understand how to represent analytical information using charts, tables, cards, and other Power BI visuals.
 
-### Common Power BI Visuals
+**Problem Statement**
+
+Numerical data and business reports can be difficult to interpret when presented only as tables.
+
+Data visualization helps communicate trends, comparisons, distributions, and performance indicators clearly.
+
+**Technologies Used**
+
+- Power BI Desktop.
+- Power BI Visualizations.
+- DAX Measures.
+
+**Visualization Techniques**
 
 | Visual | Purpose |
 |---|---|
@@ -517,56 +516,82 @@ Power BI offers a variety of visuals to communicate business information effecti
 | Pie Chart | Show proportions |
 | Donut Chart | Display category contributions |
 | Area Chart | Visualize trends and cumulative patterns |
-| Scatter Chart | Analyze relationships between numerical variables |
+| Scatter Chart | Analyze numerical relationships |
 | Card | Display a single KPI |
 | KPI Visual | Compare performance against a target |
 | Table | Display detailed records |
-| Matrix | Display summarized data in rows and columns |
+| Matrix | Display summarized data |
 | Map | Visualize geographical information |
 | Waterfall Chart | Explain increases and decreases |
-| Funnel Chart | Analyze stages in a process |
+| Funnel Chart | Analyze process stages |
 
-### Choosing the Right Visual
+**Dashboard Design Principles**
 
-- Use a line chart for time-based trends.
-- Use a bar chart for category comparisons.
-- Use cards for important KPIs.
-- Use a matrix for hierarchical summaries.
-- Use a scatter chart to explore numerical relationships.
+- Keep the layout simple and organized.
+- Place important KPIs near the top.
+- Use consistent colors and fonts.
+- Use meaningful chart titles.
+- Keep slicers and filters easy to locate.
+- Maintain alignment and spacing.
+- Avoid unnecessary visual elements.
+- Highlight important business trends.
 
-The visual should match the analytical question rather than being selected only for appearance.
+**Implementation Workflow**
+
+1. Open Report View.
+2. Select appropriate visualizations.
+3. Add the required fields.
+4. Configure chart axes and legends.
+5. Add KPI cards.
+6. Format titles, labels, and colors.
+7. Arrange the visuals into a clear layout.
+8. Validate the report.
+
+**Outcome**
+
+Developed an understanding of selecting suitable visualizations and designing professional business reports.
 
 ---
 
-## 🎛️ 11. Filters, Slicers, and Interactivity
+### Project 8: Filters, Slicers, and Interactive Reporting
 
-Power BI provides interactive features that allow users to explore reports.
+**Objective**
 
-### Filters
+To learn how to create interactive reports that allow users to explore data dynamically.
 
-Filters restrict the data displayed in a report.
+**Problem Statement**
 
-Types of filters include:
+Business users often need to analyze information based on specific dates, categories, regions, or customer segments.
 
-- Visual-level filters
-- Page-level filters
-- Report-level filters
+Interactive features allow users to filter and explore the information without creating separate reports for every requirement.
 
-### Slicers
+**Concepts and Techniques**
 
-A slicer is a visual filter that allows users to interactively select values.
+**1. Filters**
+
+Filters restrict the data displayed in reports.
+
+Types:
+
+- Visual-level filters.
+- Page-level filters.
+- Report-level filters.
+
+**2. Slicers**
+
+Slicers allow users to interactively select values.
 
 Examples:
 
-- Date
-- Region
-- Product Category
-- Customer Segment
-- Salesperson
+- Date.
+- Region.
+- Product Category.
+- Customer Segment.
+- Salesperson.
 
-### Drill-Down
+**3. Drill-Down**
 
-Drill-down allows users to move from a higher-level category to a more detailed level within a hierarchy.
+Allows users to navigate through different levels of a hierarchy.
 
 Example:
 
@@ -574,91 +599,222 @@ Example:
 Year → Quarter → Month → Day
 ```
 
-### Drill-Through
+**4. Drill-Through**
 
-Drill-through allows users to navigate to a separate report page containing detailed information related to a selected data point.
+Allows users to navigate to another report page containing detailed information related to a selected data point.
 
-### Bookmarks
+**5. Bookmarks**
 
-Bookmarks save a particular report view, including selected filters and visual states, so users can return to it or use it in navigation.
+Save a particular report view and its selected filter or visual state.
 
-### Conditional Formatting
+**6. Conditional Formatting**
 
-Conditional formatting changes the appearance of visual elements based on values or conditions.
+Changes the appearance of report visuals based on specified conditions or values.
 
-Example: Highlighting low-profit values in a table.
+**Implementation Workflow**
 
----
+1. Add slicers to the report.
+2. Configure the required fields.
+3. Apply visual, page, and report filters.
+4. Create hierarchical drill-down levels.
+5. Configure drill-through pages.
+6. Add bookmarks where appropriate.
+7. Apply conditional formatting.
+8. Test report interactions.
 
-## 🎨 12. Dashboard Design Principles
+**Outcome**
 
-A professional dashboard should communicate important information clearly and consistently.
-
-### Best Practices
-
-1. Keep the layout simple and organized.
-2. Place important KPIs near the top.
-3. Use consistent colors and fonts.
-4. Avoid unnecessary visual elements.
-5. Use meaningful chart titles.
-6. Keep slicers and filters easy to locate.
-7. Maintain alignment and spacing.
-8. Highlight important business trends.
-9. Avoid overcrowding the report.
-10. Use a consistent visual hierarchy.
-
-### Typical Dashboard Layout
-
-```text
-+----------------------------------------------+
-|              DASHBOARD TITLE                 |
-+----------------------------------------------+
-| KPI 1 | KPI 2 | KPI 3 | KPI 4                 |
-+----------------------------------------------+
-| Date Filter | Category Filter | Region Filter |
-+----------------------------------------------+
-|          Trend Analysis Chart                |
-+----------------------------------------------+
-| Category Analysis | Region Analysis          |
-+----------------------------------------------+
-|          Detailed Summary Table              |
-+----------------------------------------------+
-```
+Learned how to make Power BI reports interactive and improve the user experience through filtering and navigation features.
 
 ---
 
-## 📝 13. Power BI Exam Preparation
+### Project 9: Power BI Examination Preparation
 
-The repository also includes an `exam` folder for Power BI examination-related material.
+**Repository Folder:** `exam/`
 
-### Important Topics to Prepare
+**Objective**
+
+To revise important Power BI concepts and prepare for assessments and examinations through organized learning materials.
+
+**Topics Covered**
 
 | Topic | Concepts |
 |---|---|
 | Power BI Fundamentals | BI concepts, components, workflow |
 | Data Import | Data sources and connection modes |
-| Power Query | Data cleaning, transformations, M language |
-| Data Modeling | Relationships, cardinality, star schema |
+| Power Query | Data cleaning, transformations, M Language |
+| Data Modeling | Relationships, cardinality, Star Schema |
 | DAX | Measures, calculated columns, functions |
 | Data Visualization | Charts, tables, cards, KPIs |
 | Interactivity | Filters, slicers, bookmarks |
 | Advanced Reporting | Drill-down, drill-through, conditional formatting |
 | Power BI Service | Publishing, sharing, refresh, security |
 
-### Exam Preparation Strategy
+**Preparation Strategy**
 
-- Understand the purpose of every Power BI component.
-- Practice Power Query transformations.
-- Learn common DAX functions and their syntax.
-- Understand the difference between measures and calculated columns.
-- Practice building relationships between tables.
-- Learn which visual is appropriate for each analytical requirement.
-- Practice filters, slicers, and report interactions.
-- Revise concepts using practical examples.
+1. Understand the purpose of Power BI components.
+2. Revise data import methods.
+3. Practice Power Query transformations.
+4. Learn common DAX functions and syntax.
+5. Understand measures versus calculated columns.
+6. Revise table relationships and Star Schema.
+7. Practice selecting suitable visualizations.
+8. Understand filters and slicers.
+9. Review publishing and sharing concepts.
+10. Practice with practical examples.
+
+**Outcome**
+
+Organized important Power BI concepts for revision and strengthened theoretical and practical understanding of Business Intelligence.
 
 ---
 
-## 📁 14. Repository Structure
+## 4. Complete Power BI Development Workflow
+
+```text
+             Data Sources
+                  |
+                  v
+              Data Import
+                  |
+                  v
+              Power Query
+                  |
+                  v
+       Data Cleaning & Transformation
+                  |
+                  v
+              Data Modeling
+                  |
+                  v
+             DAX Calculations
+                  |
+                  v
+             KPI Development
+                  |
+                  v
+             Data Visualization
+                  |
+                  v
+       Interactive Reports & Dashboards
+                  |
+                  v
+            Publish & Share
+```
+
+## 5. Technologies and Tools Used
+
+| Technology / Tool | Purpose |
+|---|---|
+| Microsoft Power BI Desktop | Report and dashboard development |
+| Power Query | Data cleaning and transformation |
+| M Language | Power Query transformation expressions |
+| DAX | Analytical calculations and measures |
+| Power BI Service | Online report publishing and sharing |
+| Power BI Mobile | Viewing reports on mobile devices |
+| Power Pivot | Data modeling and relationships |
+| Excel | Spreadsheet data source |
+| SQL / MySQL | Relational data sources |
+| GitHub | Repository hosting and documentation |
+
+## 6. Important Technical Concepts
+
+| Category | Concepts |
+|---|---|
+| Data Connectivity | Get Data, Import Mode, DirectQuery |
+| Data Transformation | Remove, Replace, Split, Merge, Pivot, Unpivot |
+| Data Quality | Missing values, duplicates, data types |
+| M Language | Source steps, transformation expressions |
+| Data Modeling | Relationships, cardinality, primary and foreign keys |
+| Schema Design | Fact tables, dimension tables, Star Schema |
+| DAX Calculations | Measures, calculated columns, calculated tables |
+| Aggregation | SUM, AVERAGE, MIN, MAX |
+| Logical Analysis | IF, AND, OR, SWITCH |
+| Filter Context | CALCULATE, FILTER, ALL |
+| Time Intelligence | TOTALYTD, TOTALMTD, DATEADD |
+| KPI Development | Revenue, orders, customers, profit |
+| Visualization | Charts, cards, tables, matrices |
+| Interactivity | Slicers, filters, bookmarks, drill-through |
+| Reporting | Dashboard design, publishing, sharing |
+
+## 7. Example DAX Formula Collection
+
+### Total Sales
+
+```dax
+Total Sales =
+SUM(Sales[SalesAmount])
+```
+
+### Total Quantity
+
+```dax
+Total Quantity =
+SUM(Sales[Quantity])
+```
+
+### Average Sales
+
+```dax
+Average Sales =
+AVERAGE(Sales[SalesAmount])
+```
+
+### Unique Customers
+
+```dax
+Total Customers =
+DISTINCTCOUNT(Sales[CustomerID])
+```
+
+### Sales Category
+
+```dax
+Sales Category =
+IF(
+    Sales[SalesAmount] >= 1000,
+    "High Sales",
+    "Low Sales"
+)
+```
+
+### Year-to-Date Sales
+
+```dax
+YTD Sales =
+TOTALYTD(
+    [Total Sales],
+    'Date'[Date]
+)
+```
+
+*These formulas are illustrative examples for practicing Power BI calculations. Actual table and column names must match the dataset being analyzed.*
+
+## 8. Typical Power BI Dashboard Layout
+
+```text
++------------------------------------------------+
+|                 DASHBOARD TITLE                |
++------------------------------------------------+
+| KPI 1      | KPI 2      | KPI 3      | KPI 4    |
++------------------------------------------------+
+| Date Filter | Category Filter | Region Filter  |
++------------------------------------------------+
+|                                                |
+|              Sales Trend Analysis              |
+|                                                |
++------------------------------------------------+
+|                                                |
+| Category Analysis       | Region Analysis      |
+|                                                |
++------------------------------------------------+
+|                                                |
+|              Detailed Summary Table            |
+|                                                |
++------------------------------------------------+
+```
+
+## 9. Repository Structure
 
 ```text
 Innomatics_Research_Labs_Coaching_PowerBI/
@@ -672,61 +828,104 @@ Innomatics_Research_Labs_Coaching_PowerBI/
 └── README.md
 ```
 
-The repository is organized into two main areas:
+## 10. Installation and Execution
 
-- **Power BI:** Power BI-related learning and practical materials.
-- **exam:** Examination-related resources and preparation work.
+### Step 1: Clone the Repository
 
----
+```bash
+git clone https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_PowerBI.git
+```
 
-## 🎓 15. Key Learnings
+### Step 2: Navigate to the Repository
 
-Through this learning journey, I am developing practical knowledge of:
+```bash
+cd Innomatics_Research_Labs_Coaching_PowerBI
+```
+
+### Step 3: Install Power BI Desktop
+
+Download Microsoft Power BI Desktop from:
+
+https://powerbi.microsoft.com/desktop/
+
+### Step 4: Explore the Learning Materials
+
+Open the `Power BI` folder to access Power BI-related learning materials and practical work.
+
+### Step 5: Review Examination Resources
+
+Open the `exam` folder to access examination-related preparation materials.
+
+### Step 6: Practice Power BI
+
+Use Power BI Desktop to:
+
+1. Import datasets.
+2. Clean data using Power Query.
+3. Build data models.
+4. Create DAX measures.
+5. Develop KPIs.
+6. Design visualizations.
+7. Build interactive reports.
+
+## 11. Learning Outcomes
+
+Through this coaching program, I have developed and practiced knowledge of:
 
 - Business Intelligence fundamentals.
-- Data import and connection methods.
+- Microsoft Power BI Desktop.
+- Data import and connectivity.
 - Power Query data cleaning and transformation.
-- M language fundamentals.
-- Data modeling and relationships.
-- Star Schema concepts.
+- M Language fundamentals.
+- Data modeling and table relationships.
+- Primary keys and foreign keys.
+- Fact and dimension tables.
+- Star Schema.
 - DAX syntax and calculations.
 - Calculated columns and measures.
+- Aggregation and filter functions.
+- Time Intelligence functions.
 - KPI development.
 - Data visualization and dashboard design.
-- Interactive report development.
+- Interactive reporting.
+- Filters, slicers, bookmarks, and drill-through.
 - Power BI examination preparation.
 
----
-
-## 🚀 16. Future Learning Goals
+## 12. Future Learning Goals
 
 - Develop more end-to-end Power BI projects.
 - Strengthen advanced DAX skills.
 - Practice complex data modeling.
-- Explore row-level security (RLS).
-- Learn incremental refresh and performance optimization.
-- Improve dashboard storytelling.
-- Publish and manage reports using Power BI Service.
+- Explore Row-Level Security (RLS).
+- Learn incremental refresh.
+- Improve report performance and optimization.
+- Develop better dashboard storytelling.
+- Explore Power BI Service publishing and administration.
 - Integrate Power BI with SQL and Python workflows.
+- Work with larger and more complex datasets.
+
+## 13. Conclusion
+
+The Innomatics Research Labs Coaching Power BI repository represents my learning journey in Business Intelligence and data visualization.
+
+Through this learning process, I have developed an understanding of how raw data can be imported, cleaned, transformed, modeled, analyzed, and presented through meaningful visual reports.
+
+Learning Power Query, M Language, DAX, data modeling, KPI development, and interactive dashboard concepts has strengthened my ability to approach business data analysis systematically.
+
+I look forward to applying these skills in real-world Business Intelligence projects and continuing to improve my Power BI expertise.
+
+## 14. Acknowledgement
+
+I sincerely thank **Innomatics Research Labs**, my trainers, and mentors for providing the coaching, learning materials, practical guidance, and examination preparation resources that supported my learning journey.
+
+## 15. Connect With Me
+
+- **GitHub:** [Bhuvaneshwari244](https://github.com/Bhuvaneshwari244)
+- **Project Repository:** [Innomatics Research Labs – Coaching Power BI](https://github.com/Bhuvaneshwari244/Innomatics_Research_Labs_Coaching_PowerBI)
+- **LinkedIn:** Add your LinkedIn profile URL
 
 ---
 
-## 🏁 17. Conclusion
+⭐ Thank you for visiting my repository!
 
-This repository represents my practical learning journey in Microsoft Power BI through the Innomatics Research Labs Coaching Program.
-
-It brings together Power BI learning materials, practical exercises, and examination preparation resources.
-
-The learning process strengthens my understanding of how raw data can be transformed into structured models, meaningful calculations, interactive visualizations, and business insights.
-
-My goal is to continue developing my Business Intelligence skills and apply them to real-world analytical problems.
-
----
-
-## 👩‍💻 Author
-
-**Bhuvaneshwari Rebba**
-
-Data Analytics | Business Intelligence | Power BI | SQL | Python
-
-**Learning Program:** Innomatics Research Labs Coaching
+**Connect | Transform | Analyze | Visualize** 🚀
